@@ -1,0 +1,10 @@
+[package]
+name = "portscout"
+version = "0.1.0"
+edition = "2021"
+description = "A conservative TCP port checker for systems you are authorized to assess"
+license = "MIT"
+
+[[bin]]
+name = "portscout"
+path = "src/main.rs"
