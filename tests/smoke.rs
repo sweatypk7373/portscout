@@ -1,0 +1,1 @@
+#[test] fn ports_parse(){let p:Vec<u16>="22,80,443".split(',').map(|x|x.parse().unwrap()).collect();assert_eq!(p,vec![22,80,443]);}
